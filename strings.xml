@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">টুম্পা</string>
+    <string name="title">টুম্পা</string>
+    <string name="subtitle">আপনার বাংলা ভয়েস সহকারী</string>
+    <string name="status_idle">প্রস্তুত</string>
+    <string name="hint_idle">মাইকে চাপ দিন, তারপর ‘টুম্পা’ বলে কমান্ড দিন</string>
+    <string name="btn_start">শুরু করুন</string>
+    <string name="btn_stop">থামুন</string>
+    <string name="last_heard_label">শেষ শোনা কথা</string>
+    <string name="last_heard_empty">এখনো কিছু শোনা হয়নি</string>
+    <string name="access_on">Accessibility সক্রিয়</string>
+    <string name="access_off">Accessibility বন্ধ</string>
+    <string name="btn_access">Accessibility সেটিংস খুলুন</string>
+    <string name="commands_title">কমান্ড তালিকা</string>
+    <string name="commands_text">• কল: ‘টুম্পা, রহিম কে কল দাও’
+• অ্যাপ: ‘টুম্পা, ক্যামেরা খোলো’
+• টর্চ: ‘টুম্পা, টর্চ জ্বালাও’ বা ‘টর্চ বন্ধ করো’
+• ভলিউম: ‘টুম্পা, ভলিউম বাড়াও’ বা ‘কমাও’
+• নেভিগেশন: ‘পেছনে যাও’, ‘হোমে যাও’, ‘নিচে নামো’, ‘উপরে ওঠো’
+• ক্লিক: ‘টুম্পা, সেভ চাপো’
+• অন্যান্য: ‘সময় কত’, ‘সেটিংস খোলো’, ‘সাহায্য’, ‘থামো’</string>
+    <string name="access_description">স্ক্রল, ব্যাক, হোম ও বাটনে ক্লিক করার জন্য টুম্পার এই অনুমতি দরকার।</string>
+</resources>
